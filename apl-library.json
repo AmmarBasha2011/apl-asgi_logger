@@ -1,0 +1,20 @@
+{
+  "name": "asgi_logger",
+  "package": "asgi-logger",
+  "version": "1.0.0",
+  "title": "مكتبة asgi_logger للغة APL",
+  "description": "مكتبة asgi_logger للغة APL. كلمات عربية للغة APL تلف حزمة asgi_logger.",
+  "entry": "asgi_logger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asgi-logger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asgi_logger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asgi_logger"
+}
