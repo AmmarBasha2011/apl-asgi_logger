@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة asgi_logger للغة APL
 
 مكتبة asgi_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asgi_logger`.
